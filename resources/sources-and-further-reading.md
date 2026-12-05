@@ -1,6 +1,6 @@
 # Sources and further reading
 
-These sources cover the Web3 treasuries used as examples and the background the Treasuries pages draw on. They are a starting point rather than a complete bibliography. Core reading comes first, followed by further reading by topic.
+These sources cover the Web3 treasuries used as examples, and background reading on why treasuries matter and how they can be improved. They are a starting point rather than a complete bibliography. Core reading comes first, followed by further reading by topic.
 
 
 

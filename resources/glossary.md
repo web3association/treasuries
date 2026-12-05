@@ -1,6 +1,6 @@
 # Glossary
 
-These definitions describe how terms are used across the Treasuries pages. Terms are listed alphabetically.
+These definitions explain the terms used to describe how treasuries work. Terms are listed alphabetically.
 
 | Term                          | Meaning                                                                                                                                                                                               |
 | ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
