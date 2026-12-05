@@ -1,36 +1,44 @@
 # Table of contents
 
-* [About](README.md)
+* [Overview](README.md)
 
-## Treasuries
+## Introduction
 
-* [Purpose & responsibilities](treasuries/purpose-and-responsibilities.md)
-* [Impact of treasuries](treasuries/impact-of-treasuries.md)
-* [Functional processes](treasuries/functional-processes.md)
-* [Example treasuries](treasuries/example-treasuries.md)
+* [Treasuries at a glance](introduction/treasuries-at-a-glance.md)
+* [A simple worked example](introduction/a-simple-worked-example.md)
+* [Common questions](introduction/common-questions.md)
 
-## Web3 Treasuries
+## Understanding treasuries <a href="#treasuries" id="treasuries"></a>
 
-* [Problems & differences](web3-treasuries/problems-and-differences.md)
-* [Opportunities & concerns](web3-treasuries/opportunities-and-concerns.md)
-* [Stakeholders](web3-treasuries/stakeholders.md)
-* [Operating process](web3-treasuries/operating-process.md)
+* [What a treasury is for](treasuries/purpose-and-responsibilities.md)
+* [Income, operation and disbursement](treasuries/income-operation-and-disbursement.md)
+* [How treasuries affect people's lives](treasuries/how-treasuries-affect-peoples-lives.md)
+* [Nation, corporate and Web3 treasuries](treasuries/nation-corporate-and-web3-treasuries.md)
+* [Why treasuries are worth improving](treasuries/why-treasuries-are-worth-improving.md)
+
+## Problems and opportunities
+
+* [Problems with existing treasuries](problems-and-opportunities/problems-with-existing-treasuries.md)
+* [How Web3 can improve treasuries](problems-and-opportunities/how-web3-can-improve-treasuries.md)
+* [The value of improving Web3 treasuries](problems-and-opportunities/value-of-improving-web3-treasuries.md)
+* [Services Web3 treasuries could replace](problems-and-opportunities/services-web3-treasuries-could-replace.md)
+* [Risks and limits of Web3 treasuries](problems-and-opportunities/risks-and-limits-of-web3-treasuries.md)
+
+## Designing a Web3 treasury <a href="#web3-treasuries" id="web3-treasuries"></a>
+
 * [Funding responsibilities](web3-treasuries/funding-responsibilities.md)
+* [Aligning incentives](web3-treasuries/aligning-incentives.md)
+* [Stakeholders](web3-treasuries/stakeholders.md)
+* [Moving control from founding entities to the community](web3-treasuries/moving-control-from-founding-entities-to-the-community.md)
 
-## Incentives
+## Running and improving a treasury
 
-* [Misaligned, partially aligned & fully aligned incentives](incentives/misaligned-partially-aligned-and-fully-aligned-incentives.md)
+* [The operating process](running-and-improving-a-treasury/operating-process.md)
+* [Income, funding and governance in depth](running-and-improving-a-treasury/income-funding-and-governance-in-depth.md)
+* [How approaches are compared](running-and-improving-a-treasury/how-approaches-are-compared.md)
 
-## 🔗 Links
+## Resources
 
-* [Income](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/ZoHfKJYKPW9AnonUHAUO/)
-* [Funding](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/8L61e8ulVlk90t5mlQk1/)
-* [Governance](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/hF4E7bptYBBLKtLpZZmT/)
-
-## 📝 Analysis
-
-* [Approach comparison methodology](analysis/approach-comparison-methodology.md)
-
-## 🙋 Contributors
-
+* [Glossary](resources/glossary.md)
+* [Sources and further reading](resources/sources-and-further-reading.md)
 * [Web3 Association](https://app.gitbook.com/o/jOQu4b6VLDxaQsg2rVwG/s/zQLAwDu1M3Ts4d7syiK4/)

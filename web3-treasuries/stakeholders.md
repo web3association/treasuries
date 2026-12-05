@@ -1,78 +1,53 @@
 ---
 description: >-
-  Overview about community member, contributor and founding entity stakeholders
-  that can be found in Web3 ecosystems
+  Community members, contributors and founding entities: who they are and the
+  part each plays in a Web3 treasury.
 ---
 
 # Stakeholders
 
-Community members, contributors and founding entities are different stakeholders that can often be involved in treasury operation and decision making within a Web3 ecosystem.
+Three kinds of stakeholder are usually involved in running a Web3 treasury and making its decisions: community members, contributors and founding entities.
 
 <figure><img src="../.gitbook/assets/treasury-stakeholders.jpg" alt=""><figcaption></figcaption></figure>
 
-**Community members**
-
-* **Who are they** - Community members include anyone that participates in the ecosystem. This could mean anyone that attends ecosystem events, owns any coins or tokens, uses any of the available protocols or applications or that has any other interests or participation in the ecosystem. Both contributors and members of the founding entities would also be classed as community members.
-* **Treasury involvement** - Community members may or may not be able to participate in treasury decisions depending on how an ecosystem manages their treasury. Even if the community members are able to participate in these decisions a number of those members may not be interested in participating in these decisions and any related activities. For ecosystems that are prioritising decentralisation of the treasury, a longer term goal for the ecosystem would be to increase the participation of community members by enabling them to participate in voting on any important treasury decisions. This could also mean giving them the possibility to delegate their voting power to another community member. The level of participation from community members in treasury processes and decisions can often range from being very engaged to very passive.
 
 
+## Community members
 
-**Contributors**
+Community members are everyone who takes part in the network: people who attend its events, hold its coins or tokens, use its protocols or applications, or have any other interest in it. Contributors and the people in founding entities are community members too.
 
-* **Who are they** - Contributors are anyone that helps with supporting or improving the ecosystem. This could mean working on the infrastructure, tools, applications, growth or events that are related to the ecosystem amongst many other areas. Contributors also include anyone who contributes towards operating the treasury itself.
-* **Treasury involvement** - There are usually many important areas that require contribution efforts in a Web3 ecosystem such as the infrastructure that supports the network's operation. This means it will be fairly common that only a subset of ecosystem contributors will directly be helping with operating the treasury systems and processes. Contributors that work on operating the treasury could be selected by a founding entity or be elected through community governance. In terms of payment for these contributors, this could come from the founding entities or through treasury funds. There is an amount of time commitment involved with becoming a contributor in these ecosystems as those interested would need to develop a certain level of skill and knowledge to effectively contribute towards improving and maintaining the treasury systems and processes.
+Whether community members can take part in treasury decisions depends on how the network runs its treasury. Even where they can, many will not be interested, and their involvement can range from very engaged to very passive. A network that wants a decentralised treasury aims, over time, to let community members vote on important treasury decisions, or delegate their voting power to another member.
 
 
 
-**Founding entities**
+## Contributors
 
-* **Who are they** - The founding entities are any entity that was setup at the beginning to help with the growth and development of the ecosystem. The original founders may or may not still be involved with the ecosystem however the founding entities will often have some level of influence over the ecosystem such as how the treasury is operated and how assets are being disbursed. For some ecosystems this can come in the form of a foundation that handles ecosystem treasury assets which this founding entity is then fully responsible for. For other ecosystems the founding entities could be in the process of creating a decentralised treasury system where the control over that system itself may or may not have been fully handed over to the community whilst it's still being developed.
-* **Treasury involvement** - Founding entities will often be the most highly engaged and responsible for an ecosystem's treasury, in the beginning the founding entities are needed to set up any initial systems and processes.
+Contributors are everyone who supports or improves the network, for example by working on its infrastructure, tools, applications, growth or events. They include the people who run the treasury itself.
 
-
-
-## Long term considerations
-
-Further considerations can be made about the ecosystems that are trying to increase the amount of decentralisation in how their treasury is operated.
-
-<figure><img src="../.gitbook/assets/treasury-stakeholders-long-term.jpg" alt=""><figcaption></figcaption></figure>
+A network needs work in many areas, such as the infrastructure that keeps it running, so usually only some contributors help to run the treasury. They can be chosen by a founding entity or elected by the community, and paid by a founding entity or from the treasury. Contributing takes time, because people need to build the skills and knowledge to maintain and improve the treasury's systems and processes.
 
 
 
-**Community influence on treasury decisions should increase over time**
+## Founding entities
 
-Increasing the decentralisation of the treasury will mean pushing decisions about how community assets should be used to the edges of the community. To achieve this, the amount of participation from the community members in treasury decisions will need to increase over time. The creation of systems that invite community participation in a way that is easy to use and that is inclusive will be important for achieving this outcome. Example treasury decisions that the community will need to be concerned about include where and how funds are being disbursed, which contributors are being elected to help with operating the treasury if any and what treasury system parameter changes are currently being suggested.
+Founding entities are the organisations set up at the start to grow and develop the network. The original founders may or may not still be involved, but the founding entities often keep some influence, for example over how the treasury is run and how its assets are paid out. In some networks a foundation holds the treasury's assets and is fully responsible for them. In others the founding entities are building a decentralised treasury, and control may or may not yet have passed fully to the community while it is being developed.
 
-
-
-**Contributors involvement in the treasuries operation should increase over time**
-
-For a Web3 ecosystem to become more decentralised the responsibility of contributors that help with the operation of the treasury should increase over time when compared to the responsibility of the founding entities. This will mean creating solutions that will allow for more of the operational control of the treasury to be handled by the community and contributors in the ecosystem rather than the founding entities. This should result in a reducing amount of founding entity influence over time and an increasing amount of the contributors that the community is selecting themselves.
+Founding entities are usually the most engaged stakeholders and the most responsible for the treasury. At the start, they are needed to set up its first systems and processes.
 
 
 
-**Founding entities influence should reduce over time**
-
-Reducing the control and influence of the founding entities over time will help with increasing the amount of decentralisation of the network and give the community more stewardship over how the treasury is operated. One way this can be achieved is if the community can select which contributors get compensated for helping to support and improve the operation of the treasury. Another way the founding entities influence could be further reduced is if contributors working in these entities are able to migrate to different funding mechanisms where they can be elected and compensated through the treasury itself using community governance rather than being funded by the founding entity.
+## Why contributors matter most over the long term
 
 
 
-**Number of contributors can expand or contract in response to the needs of the ecosystem**
+**Community members can easily move to other networks**
 
-The treasury systems and processes may require more or less contribution effort over time as the systems and processes start to mature and become more automated and as the external environment changes. Due to a constantly changing environment it could be expected to see the number of contributors involved in the operation of the treasury to expand and contract based on the needs of the ecosystem at any given point in time.
-
-
-
-## Long term importance of contributors for Web3 treasuries
+Web3 networks are digital first. Anyone can join and use them, so community members can use several networks at once and move from one to another at a moment's notice. A network therefore needs to attract and keep good contributors so that it develops at least as fast as its competitors.
 
 
 
-**Community members can easily move to other ecosystems**
+**The skill of a network's contributors shapes how it develops**
 
-Web3 ecosystems are inherently digital first networks. Anyone can participate and use these networks for their own benefit. This means community members are easily able to use and benefit from multiple ecosystems and can fully migrate from one ecosystem to another at a moment's notice. This reality helps to highlight the importance of ecosystems being able to attract and retain quality contributors so that ecosystems can continue to grow and develop at a similar or faster pace than its competitors.
+The skill and competence of a Web3 network's contributors strongly influence how it evolves and whether it succeeds, from the developers who maintain its node software to the people who run its treasury. In the end, the people improving the network create the reasons for community members to stay involved over the long term.
 
-
-
-**The skill and competence of an ecosystems contributors will highly impact how it evolves and improves over time**
-
-Both nation states and corporations require highly skilled professionals that are competent in contributing towards the overall success and daily operation of these organisations. In a similar vein, the skill level and competence of the contributors involved in different Web3 ecosystems will also be highly influential on the long term evolution and success of these ecosystems. Ultimately it will be the people who are actually contributing towards improving these emerging Web3 ecosystems that end up creating the right incentives and reasons for community members to engage and participate in an ecosystem over the long term.
+How the balance between these stakeholders should change over time is set out in [moving control from founding entities to the community](moving-control-from-founding-entities-to-the-community.md).
