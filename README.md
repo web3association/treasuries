@@ -1,9 +1,3 @@
----
-description: >-
-  How treasuries take in, hold and spend shared funds, and how Web3 networks can
-  run them more openly.
----
-
 # Overview
 
 <figure><img src=".gitbook/assets/treasuries-header (1).png" alt=""><figcaption></figcaption></figure>
