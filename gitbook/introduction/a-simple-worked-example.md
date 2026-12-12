@@ -8,7 +8,7 @@ description: >-
 
 This example follows a hypothetical Web3 network through the first years of its treasury. The figures are illustrative.
 
-
+<br>
 
 ## Income
 
@@ -16,13 +16,13 @@ At launch, the network's founding entity sets aside 50 million coins as a genesi
 
 Once the network is in wider use, it adds a small network coin tax, a regular charge on every balance, to give the treasury a predictable income after the genesis allocation has been spent. The [Income](https://income.web3treasuries.org/) space compares these and other sources.
 
-
+<br>
 
 ## What the treasury funds
 
 The community agrees that the treasury will take on the first four [funding responsibilities](../web3-treasuries/funding-responsibilities.md): node operating costs, network and infrastructure development, protocols and software libraries, and application development. Ecosystem initiatives and public goods can be added later if income allows.
 
-
+<br>
 
 ## One turn of the operating process
 
@@ -33,7 +33,7 @@ The community agrees that the treasury will take on the first four [funding resp
 
 See [the operating process](../running-and-improving-a-treasury/operating-process.md).
 
-
+<br>
 
 ## Who decides
 

@@ -8,7 +8,7 @@ description: >-
 
 A treasury holds a community's shared funds and decides how they are used. Nations, companies and Web3 networks all have one. Web3 networks can run theirs in the open, which brings new opportunities and new risks.
 
-
+<br>
 
 ## The argument
 

@@ -8,7 +8,7 @@ Web3 networks keep their treasuries on public ledgers, where every payment can b
 
 The pages that follow explain what treasuries do, where existing treasuries fall short, what Web3 changes, and how a Web3 treasury can be designed, run and improved over time. Most of the detailed analysis so far concerns funding, which the [Funding](https://funding.web3treasuries.org/) space covers in depth.
 
-
+<br>
 
 ## What is covered
 
@@ -19,7 +19,7 @@ The pages that follow explain what treasuries do, where existing treasuries fall
 * **Running and improving a treasury:** A repeating operating process for making decisions and improving, where to find detailed comparisons of income, funding and governance approaches, and how those approaches are compared.
 * **Resources:** A glossary, sources and further reading, and the current contributors.
 
-
+<br>
 
 ## What is not covered
 

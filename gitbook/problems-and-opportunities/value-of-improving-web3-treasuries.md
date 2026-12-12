@@ -8,7 +8,7 @@ description: >-
 
 A simple calculation shows how much value even small improvements to Web3 treasuries could create.
 
-
+<br>
 
 ## How much Web3 treasuries hold
 
@@ -16,7 +16,7 @@ The combined market value of cryptocurrencies has at times been well above $1 tr
 
 Trackers such as [DefiLlama](https://defillama.com/treasuries) and [DeepDAO](https://deepdao.io/organizations) list the value of many of these treasuries. Even a cautious reading of them puts the total well above $10 billion. Neither list covers every blockchain or application, so the real total is higher.
 
-
+<br>
 
 ## What an improvement is worth
 
@@ -36,7 +36,7 @@ Each year a treasury pays out part of what it holds. An improvement might save t
 
 The figures are illustrations rather than measurements. Even at the lowest end, with $10 billion held and 1% paid out each year, a 1% improvement is worth $1 million a year.
 
-
+<br>
 
 ## Why it matters more as treasuries grow
 

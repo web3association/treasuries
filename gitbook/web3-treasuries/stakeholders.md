@@ -10,7 +10,7 @@ Three kinds of stakeholder are usually involved in running a Web3 treasury and m
 
 <figure><img src="../.gitbook/assets/treasury-stakeholders.jpg" alt=""><figcaption></figcaption></figure>
 
-
+<br>
 
 ## Community members
 
@@ -18,7 +18,7 @@ Community members are everyone who takes part in the network: people who attend 
 
 Whether community members can take part in treasury decisions depends on how the network runs its treasury. Even where they can, many will not be interested, and their involvement can range from very engaged to very passive. A network that wants a decentralised treasury aims, over time, to let community members vote on important treasury decisions, or delegate their voting power to another member.
 
-
+<br>
 
 ## Contributors
 
@@ -26,7 +26,7 @@ Contributors are everyone who supports or improves the network, for example by w
 
 A network needs work in many areas, such as the infrastructure that keeps it running, so usually only some contributors help to run the treasury. They can be chosen by a founding entity or elected by the community, and paid by a founding entity or from the treasury. Contributing takes time, because people need to build the skills and knowledge to maintain and improve the treasury's systems and processes.
 
-
+<br>
 
 ## Founding entities
 
@@ -34,17 +34,17 @@ Founding entities are the organisations set up at the start to grow and develop 
 
 Founding entities are usually the most engaged stakeholders and the most responsible for the treasury. At the start, they are needed to set up its first systems and processes.
 
-
+<br>
 
 ## Why contributors matter most over the long term
 
-
+<br>
 
 **Community members can easily move to other networks**
 
 Web3 networks are digital first. Anyone can join and use them, so community members can use several networks at once and move from one to another at a moment's notice. A network therefore needs to attract and keep good contributors so that it develops at least as fast as its competitors.
 
-
+<br>
 
 **The skill of a network's contributors shapes how it develops**
 

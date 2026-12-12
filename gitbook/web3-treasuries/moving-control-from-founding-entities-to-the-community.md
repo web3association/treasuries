@@ -10,19 +10,19 @@ A network that wants a more decentralised treasury needs to shift the balance be
 
 <figure><img src="../.gitbook/assets/treasury-stakeholders-long-term.jpg" alt=""><figcaption></figcaption></figure>
 
-
+<br>
 
 ## The community's influence over decisions should grow
 
 Decentralising a treasury means pushing decisions about how community assets are used out to the community itself. That requires more community members to take part in treasury decisions over time, through systems that are easy to use and inclusive. The decisions that matter include where and how funds are paid out, which contributors, if any, are elected to run the treasury, and which changes to the treasury's parameters are being proposed.
 
-
+<br>
 
 ## Contributors' part in running the treasury should grow
 
 As a network decentralises, the contributors who run the treasury should take on more responsibility relative to the founding entities. That needs tools that hand more operational control to the community and its contributors. The founding entities' influence then falls, and more of the contributors are ones the community has chosen itself.
 
-
+<br>
 
 ## Founding entities' influence should fall
 
@@ -30,7 +30,7 @@ Reducing the founding entities' control gives the community more stewardship of 
 
 Contributionism makes a similar case for organisations: [governance rights should end](https://docs.contributionism.io/the-contributionist-framework/governance-rights-and-justified-differences) after an agreed period, so that control stays with the people still contributing.
 
-
+<br>
 
 ## The number of contributors should follow the network's needs
 
