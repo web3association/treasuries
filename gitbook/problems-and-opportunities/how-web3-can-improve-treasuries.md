@@ -8,7 +8,7 @@ description: >-
 
 Blockchains and other distributed ledgers offer many ways to improve how treasuries are built and run, and many of them increase economic stability and efficiency. Efficiency gains can cut costs, speed up growth or free more funds for public goods. Because Web3 treasuries are growing, even small percentage improvements in how they are managed and how funds are paid out can produce a large return. If $10 billion of Web3 treasuries pays out 1% a year, making that spending just 1% more effective is worth $1 million a year. [The value of improving Web3 treasuries](value-of-improving-web3-treasuries.md) works through the numbers.
 
-
+<br>
 
 ## Transparency and accountability
 
@@ -20,7 +20,7 @@ Blockchains and other distributed ledgers offer many ways to improve how treasur
 
 **Better data.** With every transaction public, data about the treasury, such as the assets available and how they are being used, is easy to reach. It can feed financial reports and forecasting tools that guide future decisions.
 
-
+<br>
 
 ## Lower costs and automation
 
@@ -30,7 +30,7 @@ Blockchains and other distributed ledgers offer many ways to improve how treasur
 
 **Automated smart contracts.** Payments and contractual agreements can be paid out automatically by smart contracts, with the conditions for payment built in. Payments arrive on time and need less manual oversight. Automated liquidity management can also make risk management more effective at protecting the treasury's assets.
 
-
+<br>
 
 ## Wider participation
 
@@ -40,7 +40,7 @@ Blockchains and other distributed ledgers offer many ways to improve how treasur
 
 **Identity.** Self-sovereign identity (SSI) can show who has received funding from the treasury, reducing duplicate identities and fraud. It also lets people own their data and control who can see it. Zero-knowledge (ZK) proofs can allow private voting on governance decisions.
 
-
+<br>
 
 ## Resilience and security
 

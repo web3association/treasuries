@@ -10,7 +10,7 @@ Every treasury does three things. It takes in income, it operates, holding and p
 
 <figure><img src="../.gitbook/assets/treasury-process.png" alt=""><figcaption></figcaption></figure>
 
-
+<br>
 
 ## Income
 
@@ -24,7 +24,7 @@ A Web3 treasury needs a continuing source of income to last. It can come from on
 
 The [Income](https://income.web3treasuries.org/) space compares these approaches in detail.
 
-
+<br>
 
 ## Operation
 
@@ -32,7 +32,7 @@ Operating a treasury covers governance decisions, storing and managing assets, r
 
 Four responsibilities have long been central to running a treasury, and each applies to a Web3 treasury.
 
-
+<br>
 
 **Managing assets and liabilities**
 
@@ -43,25 +43,25 @@ Four responsibilities have long been central to running a treasury, and each app
 
 How well these are managed affects the network's sustainability and growth over the long term.
 
-
+<br>
 
 **Managing risk**
 
 A treasury that holds other people's assets must manage existing and emerging risks. That includes deciding how accounts and transactions are secured, such as who holds the private keys and how many of them must approve a payment, and dealing with external risks such as a fall in the network coin's price or a wider market downturn. Much of the work is planning for these risks in advance so that the treasury's assets stay protected.
 
-
+<br>
 
 **Complying with regulation**
 
 A Web3 network operates across many jurisdictions, so a treasury that accepts income and pays out funds must make sure those activities comply with the rules of each one, for example by checking the identity of the people it pays where the law requires it. The treasury follows current and future policy in those places and supports internal efforts to comply.
 
-
+<br>
 
 **Strategic planning**
 
 People who manage treasuries often play an important part in strategic planning. Financial strategy aligns the treasury's work with the community's goals. A treasury may also assess and support larger commitments, such as a major network upgrade funded over several years.
 
-
+<br>
 
 ## Disbursement
 

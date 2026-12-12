@@ -12,7 +12,7 @@ Nation, corporate and Web3 treasuries do the same basic job for very different c
 * **Corporate treasuries** manage a company's assets to support its long-term growth and stability for the benefit of its shareholders.
 * **Web3 treasuries** support the growth and stability of decentralised networks. They fund initiatives that grow the community, improve the underlying technology and enable new uses.
 
-
+<br>
 
 ## How they differ
 
@@ -25,7 +25,7 @@ Nation, corporate and Web3 treasuries do the same basic job for very different c
 | Transparency             | Choose how open to be about budgets, statements and transactions. Nations are usually required to be fully transparent, but this is hard to verify                       | Public blockchains keep every transaction on a public ledger, so it is very difficult or impossible to hide or alter how funds are used     |
 | Wider concerns           | Nations must weigh geopolitics, international trade and diplomacy                                                                                                        | Operate globally but do not yet face those concerns, and focus on technical development, community growth and the protocol's sustainability |
 
-
+<br>
 
 ## Web3 examples
 

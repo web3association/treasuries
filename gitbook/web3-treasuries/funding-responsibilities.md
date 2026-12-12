@@ -10,7 +10,7 @@ A Web3 treasury can fund a wide range of initiatives that benefit the network or
 
 <figure><img src="../.gitbook/assets/treasury-responsibilities.jpg" alt=""><figcaption></figcaption></figure>
 
-
+<br>
 
 ## Seven levels of responsibility
 
@@ -24,7 +24,7 @@ Each level adds to the ones before it.
 6. **Global public goods.** Work that benefits people around the world, such as scientific, technical and medical research, or open-source software that may not run on the network at all.
 7. **Location public goods.** Work focused on particular places, such as nature, wildlife, water and air quality, roads and public infrastructure.
 
-
+<br>
 
 ## Choosing the responsibilities
 
@@ -32,7 +32,7 @@ A network can include or leave out any of these according to its own preferences
 
 The list is ordered roughly by how close each kind of work is to the network itself. Global and location public goods go beyond the network's own needs to benefit the wider community and society.
 
-
+<br>
 
 ## How the levels match the spending order in Money
 
@@ -47,7 +47,7 @@ The list is ordered roughly by how close each kind of work is to the network its
 
 In that model the treasury itself pays node operators out of the charge, rather than fees paying them directly as in level 1. See [recommended demurrage implementation](https://money.economy2.org/web3-network-coins/recommended-demurrage-implementation). [Tax](https://tax.economy2.org/non-distortionary-taxes/web3-network-coin-taxes) lists the same kinds of work as what a network coin tax should fund.
 
-
+<br>
 
 ## Safeguards against capture
 

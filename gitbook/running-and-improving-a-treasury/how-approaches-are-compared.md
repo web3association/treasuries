@@ -8,7 +8,7 @@ description: >-
 
 The [Income](https://income.web3treasuries.org/), [Funding](https://funding.web3treasuries.org/) and [Governance](https://governance.web3treasuries.org/) spaces compare the approaches that could be used for each part of a treasury. Every comparison works the same way: it lists the factors that matter most, then scores each approach on how well it addresses each factor.
 
-
+<br>
 
 ## What each factor includes
 
@@ -17,7 +17,7 @@ The [Income](https://income.web3treasuries.org/), [Funding](https://funding.web3
 * **Maximum score.** How important the factor is, from 1 to 5.
 * **Scoring questions.** Questions that help decide how well an approach addresses the factor, and so what score to give it.
 
-
+<br>
 
 ## How scores are calculated
 
@@ -31,7 +31,7 @@ Each approach receives points out of 5 for each factor, showing how well it addr
 | 4 (80%)         | 4                                | 3.2                                | 2.4                                    |
 | 5 (100%)        | 5                                | 4                                  | 3                                      |
 
-
+<br>
 
 ## Why this method
 
