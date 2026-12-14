@@ -43,7 +43,7 @@
 * [Sources and further reading](resources/sources-and-further-reading.md)
 * [Web3 Association](https://docs.web3association.io/)
 
-## 🔗 Related resources <a href="#links" id="links"></a>
+## 🔗 Related topics <a href="#links" id="links"></a>
 
 * [Income](https://income.web3treasuries.org/)
 * [Funding](https://funding.web3treasuries.org/)

@@ -73,11 +73,11 @@
         ]
       },
       {
-        "group": "🔗 Related resources",
+        "group": "🔗 Related topics",
         "pages": [
-          "related-resources/income",
-          "related-resources/funding",
-          "related-resources/governance"
+          "related-topics/income",
+          "related-topics/funding",
+          "related-topics/governance"
         ]
       }
     ]
@@ -89,5 +89,19 @@
         "href": "https://web3association.io"
       }
     ]
-  }
+  },
+  "redirects": [
+    {
+      "source": "/related-resources/funding",
+      "destination": "/related-topics/funding"
+    },
+    {
+      "source": "/related-resources/governance",
+      "destination": "/related-topics/governance"
+    },
+    {
+      "source": "/related-resources/income",
+      "destination": "/related-topics/income"
+    }
+  ]
 }
